@@ -4,7 +4,7 @@ Fast browser-based utilities for developers, API work, debugging, and daily engi
 
 ## Included
 
-- 12 browser-based tools.
+- 24 browser-based tools.
 - 4 guide pages.
 - Privacy, terms, disclaimer, contact, sitemap, robots, and GitHub Pages support.
 
